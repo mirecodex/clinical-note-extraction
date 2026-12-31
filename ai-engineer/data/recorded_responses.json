@@ -1,0 +1,45 @@
+{
+  "source": "gemini-3.6-flash, 2026-12-30",
+  "replies": {
+    "note_01": [
+      {
+        "text": "{\"symptoms\":[\"trockenen Reizhusten\"],\"medications\":[{\"name\":\"Ibuprofen\",\"dose\":\"400mg\",\"status\":\"active\"}],\"allergies_or_warnings\":[],\"follow_up_actions\":[\"viel trinken\",\"Wiedervorstellung bei Fieber > 38.5 C\"],\"uncertainty_flags\":[]}",
+        "seconds": 5.53,
+        "input_tokens": 449,
+        "output_tokens": 873
+      }
+    ],
+    "note_02": [
+      {
+        "text": "{\"symptoms\":[\"Hypertonie\",\"RR heute 148/92 mmHg (links)\",\"Knochelodem\"],\"medications\":[{\"name\":\"Ramipril\",\"dose\":\"5mg\",\"status\":\"active\"},{\"name\":\"Amlodipin\",\"dose\":\"5mg\",\"status\":\"stopped\"},{\"name\":\"HCT\",\"dose\":\"12.5mg\",\"status\":\"uncertain\"}],\"allergies_or_warnings\":[],\"follow_up_actions\":[\"Umstellung auf Ramipril 5mg + HCT 12.5mg\"],\"uncertainty_flags\":[\"HCT: Umstellung nur besprochen\"]}",
+        "seconds": 10.9,
+        "input_tokens": 461,
+        "output_tokens": 1689
+      }
+    ],
+    "note_03": [
+      {
+        "text": "{\"symptoms\":[],\"medications\":[],\"allergies_or_warnings\":[],\"follow_up_actions\":[\"Termin zur Nachsorge am kommenden Dienstag\"],\"uncertainty_flags\":[\"Brief liegt noch nicht vor\",\"Termin zur Nachsorge am kommenden Dienstag\"]}",
+        "seconds": 4.67,
+        "input_tokens": 424,
+        "output_tokens": 897
+      }
+    ],
+    "note_04": [
+      {
+        "text": "{\"symptoms\":[\"unkomplizierte Zystitis\",\"Nitrit positiv\"],\"medications\":[{\"name\":\"Fosfomycin\",\"dose\":\"3g\",\"status\":\"prescribed\"}],\"allergies_or_warnings\":[\"V.a. Penicillinallergie (Exanthem 2018, nicht gesichert)\"],\"follow_up_actions\":[\"Kontrolle nur bei Persistenz\"],\"uncertainty_flags\":[\"V.a. Penicillinallergie (Exanthem 2018, nicht gesichert)\"]}",
+        "seconds": 7.46,
+        "input_tokens": 435,
+        "output_tokens": 1613
+      }
+    ],
+    "note_05": [
+      {
+        "text": "{\"symptoms\":[],\"medications\":[{\"name\":\"Metf...\",\"dose\":null,\"status\":\"uncertain\"}],\"allergies_or_warnings\":[],\"follow_up_actions\":[\"Pause vor KM-CT am 14.05.\",\"Dosierung und genauer Termin muessen mit der Praxis verifiziert werden.\"],\"uncertainty_flags\":[\"Metf...: Unleserliche Notiz, Dosierung und genauer Termin muessen mit der Praxis verifiziert werden.\"]}",
+        "seconds": 6.49,
+        "input_tokens": 432,
+        "output_tokens": 1385
+      }
+    ]
+  }
+}

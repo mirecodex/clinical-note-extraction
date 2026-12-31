@@ -1,3 +1,25 @@
+# Solution
+
+Reads the 5 German notes, asks Gemini for structured data, checks every answer against the note, and evaluates the result.
+
+## Decision Log
+
+1. **Built first:** the schema and the checks against the note. Valid JSON can still contain a made-up dose.
+2. **Biggest tradeoff:** strict checks. A rejected answer gets one retry, then goes to manual review. I'd rather have a doctor look at a good answer than let a wrong dose through.
+3. **Known gap:** the rules compare text, they don't understand it. On a new note, a missed symptom or a drug wrongly marked as active can still get through.
+4. **AI tools:** I handled the solutioning, logic, and core code, then used Claude Code to translate parts of it faster and polish/fix rough edges. Its first prompt let Gemini merge two drugs into one entry, which we only caught in the live run.
+5. **With another day:** more notes, labelled by a clinician, to see how often the status is wrong. Real patient data would also need a GDPR review and a paid API tier.
+
+Time spent: 78 minutes, including planning.
+
+## Run it
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python evaluate.py
+
+---
+
 # AI Engineer — Practical Exercise (ClinicOS / NoscAi)
 
 - **Timebox:** 60–90 minutes (please stop at 90 minutes — we value judgment over polish)

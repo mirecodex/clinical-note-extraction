@@ -1,0 +1,79 @@
+```note_01
+  PASS  valid_schema
+  PASS  nothing_invented
+  PASS  right_medications
+  PASS  right_doses
+  PASS  right_statuses
+  PASS  expected_terms_found
+  PASS  negated_fever_left_out
+
+note_02
+  PASS  valid_schema
+  PASS  nothing_invented
+  PASS  right_medications
+  PASS  right_doses
+  PASS  right_statuses
+  PASS  expected_terms_found
+  PASS  negated_fever_left_out
+
+note_03
+  PASS  valid_schema
+  PASS  nothing_invented
+  PASS  right_medications
+  PASS  right_doses
+  PASS  right_statuses
+  PASS  expected_terms_found
+  PASS  negated_fever_left_out
+
+note_04
+  PASS  valid_schema
+  PASS  nothing_invented
+  PASS  right_medications
+  PASS  right_doses
+  PASS  right_statuses
+  PASS  expected_terms_found
+  PASS  negated_fever_left_out
+
+note_05
+  PASS  valid_schema
+  PASS  nothing_invented
+  PASS  right_medications
+  PASS  right_doses
+  PASS  right_statuses
+  PASS  expected_terms_found
+  PASS  negated_fever_left_out
+
+Bad replies are rejected
+  PASS  broken JSON
+  PASS  extra field
+  PASS  unknown status
+  PASS  invented dose
+  PASS  dose of another drug
+  PASS  part of a dose
+  PASS  uncertain, not flagged
+  PASS  invented date
+  PASS  invented diagnosis
+  PASS  name completed
+  PASS  dose with '?'
+  PASS  added year
+  PASS  empty answer
+  PASS  skipped dose
+  PASS  dose of the next drug
+  PASS  unit left out
+  PASS  discussed as prescribed
+  PASS  unreadable as active
+  PASS  short invented diagnosis
+  PASS  days turned into weeks
+
+Retry and fallback
+  PASS  retry_fixes_bad_reply
+  PASS  second_bad_reply_goes_to_manual_review
+
+Latency and cost   calls  seconds  tokens in  tokens out       USD
+  note_01              1     5.53        449         873   0.00722
+  note_02              1    10.90        461        1689   0.01336
+  note_03              1     4.67        424         897   0.00736
+  note_04              1     7.46        435        1613   0.01275
+  note_05              1     6.49        432        1385   0.01104
+
+57 of 57 checks passed````
